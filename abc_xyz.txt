@@ -1,0 +1,5 @@
+Name = xyz
+email id = xyz@dbg.com
+department = Analyst
+store date = 22/22/2022
+location = noida
